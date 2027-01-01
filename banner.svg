@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Akash Yadav</title>
+  <desc id="desc">Web developer profile banner with a geometric monogram</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#172b37"/></linearGradient>
+    <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#6ef2c3"/><stop offset="1" stop-color="#56a8ff"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a6d9dd" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke="#60d8c8" stroke-opacity=".18">
+    <path d="M810 320L1020 0M850 320L1060 0M890 320L1100 0M930 320L1140 0M970 320L1180 0M1010 320L1220 0"/>
+    <circle cx="1000" cy="158" r="117"/><circle cx="1000" cy="158" r="136"/>
+  </g>
+  <path d="M50 55H96" stroke="#6ef2c3" stroke-width="3"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="3" fill="#72e8ca"><text x="50" y="88">DEVELOPER PROFILE</text></g>
+  <text x="48" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-3" fill="#f1f7fa">Akash Yadav</text>
+  <text x="51" y="209" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#b8cbd2">Web developer · JavaScript &amp; Node.js</text>
+  <path d="M51 251H620" stroke="#38505b"/>
+  <text x="51" y="280" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#89a6b2">BUILD  /  TEST  /  REFINE</text>
+  <g transform="translate(913 72)">
+    <rect width="174" height="174" rx="34" fill="#132832" stroke="#5ad8b9" stroke-opacity=".65"/>
+    <path d="M32 130L75 39H96L141 130H117L86 64L54 130Z" fill="url(#accent)"/>
+    <path d="M64 112H107" stroke="#6ef2c3" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>
